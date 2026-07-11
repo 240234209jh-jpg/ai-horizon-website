@@ -1,0 +1,1090 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>人工智能 | 智能驱动世界</title>
+  <meta name="description" content="一个关于人工智能的未来科技风单页网站，介绍 AI 的核心能力、应用领域与未来展望。">
+  <style>
+:root {
+  /* Design tokens */
+  --bg: #060816;
+  --text: #eef5ff;
+  --muted: #9aa8c7;
+  --muted-strong: #c3d0ea;
+  --cyan: #29f3ff;
+  --blue: #4b7cff;
+  --purple: #9a5cff;
+  --line: rgba(151, 188, 255, 0.18);
+  --line-bright: rgba(41, 243, 255, 0.42);
+  --content: 1180px;
+  --radius: 8px;
+  --shadow-soft: 0 18px 50px rgba(0, 0, 0, 0.28);
+  --shadow-glow: 0 24px 74px rgba(22, 65, 255, 0.18);
+  --transition: 0.25s ease;
+  --nav-height: 76px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--text);
+  font-family: "Segoe UI", "Microsoft YaHei", Arial, sans-serif;
+  line-height: 1.6;
+  background:
+    radial-gradient(circle at 18% 14%, rgba(41, 243, 255, 0.14), transparent 30%),
+    radial-gradient(circle at 86% 8%, rgba(154, 92, 255, 0.16), transparent 28%),
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    var(--bg);
+  background-size: auto, auto, 44px 44px, 44px 44px, auto;
+  overflow-x: hidden;
+}
+
+body::before {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  content: "";
+  background:
+    linear-gradient(115deg, transparent 0 40%, rgba(41, 243, 255, 0.055) 41%, transparent 42% 100%),
+    linear-gradient(65deg, transparent 0 64%, rgba(154, 92, 255, 0.055) 65%, transparent 66% 100%);
+  pointer-events: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible,
+.btn:focus-visible,
+.nav-cta:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 4px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+/* Layout */
+.navbar,
+.section-shell,
+.footer-inner {
+  width: min(var(--content), calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.section-shell {
+  padding: 96px 0;
+  scroll-margin-top: calc(var(--nav-height) + 28px);
+}
+
+.section-heading {
+  max-width: 760px;
+  margin-bottom: 38px;
+}
+
+.eyebrow {
+  margin: 0 0 16px;
+  color: var(--cyan);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+h2 {
+  max-width: 760px;
+  margin-bottom: 20px;
+  font-size: clamp(2rem, 4vw, 3.35rem);
+  line-height: 1.14;
+  letter-spacing: 0;
+}
+
+h3 {
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+  line-height: 1.35;
+}
+
+/* Navigation */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(4, 7, 18, 0.78);
+  backdrop-filter: blur(18px);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--nav-height);
+  gap: 24px;
+}
+
+.logo,
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.06rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.logo-mark {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid rgba(41, 243, 255, 0.42);
+  border-radius: var(--radius);
+  color: var(--cyan);
+  background: linear-gradient(135deg, rgba(41, 243, 255, 0.14), rgba(154, 92, 255, 0.16));
+}
+
+.nav-links,
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 3vw, 34px);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.nav-links a,
+.footer-links a {
+  position: relative;
+  color: var(--muted);
+  font-size: 0.96rem;
+  white-space: nowrap;
+  transition: color var(--transition);
+}
+
+.nav-links a::after {
+  position: absolute;
+  right: 0;
+  bottom: -8px;
+  left: 0;
+  height: 1px;
+  content: "";
+  background: linear-gradient(90deg, var(--cyan), var(--purple));
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform var(--transition);
+}
+
+.nav-links a:hover,
+.footer-links a:hover {
+  color: var(--text);
+}
+
+.nav-links a:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Buttons */
+.nav-cta,
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 22px;
+  border: 1px solid rgba(41, 243, 255, 0.34);
+  border-radius: var(--radius);
+  font-weight: 700;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition), background var(--transition);
+}
+
+.nav-cta,
+.btn-primary {
+  color: #04101d;
+  background: linear-gradient(135deg, var(--cyan), var(--blue) 56%, var(--purple));
+  box-shadow: 0 0 28px rgba(41, 243, 255, 0.2);
+}
+
+.btn-secondary {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+}
+
+.nav-cta:hover,
+.btn:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 255, 255, 0.62);
+  box-shadow: 0 16px 38px rgba(41, 243, 255, 0.22);
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(340px, 0.94fr);
+  align-items: center;
+  min-height: calc(100vh - var(--nav-height));
+  gap: 52px;
+  padding-top: 92px;
+}
+
+h1 {
+  max-width: 820px;
+  margin-bottom: 26px;
+  font-size: clamp(3.2rem, 6.8vw, 6.1rem);
+  line-height: 1.02;
+  letter-spacing: 0;
+}
+
+.title-line {
+  display: block;
+}
+
+.title-gradient {
+  width: fit-content;
+  max-width: 100%;
+  color: transparent;
+  background: linear-gradient(100deg, #6f92ff, #54dce8 48%, #9a72ff);
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+.hero-text {
+  max-width: 650px;
+  margin-bottom: 32px;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 150px));
+  gap: 12px;
+  max-width: 520px;
+  padding: 0;
+  margin: 0;
+}
+
+.hero-stats div {
+  padding: 12px 15px;
+  border: 1px solid rgba(151, 188, 255, 0.16);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.038);
+}
+
+.hero-stats dt {
+  margin-bottom: 2px;
+  color: #8feaf2;
+  font-size: 1.16rem;
+  font-weight: 800;
+}
+
+.hero-stats dd {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.hero-visual {
+  position: relative;
+  width: min(100%, 500px);
+  aspect-ratio: 1;
+  margin-left: auto;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, rgba(41, 243, 255, 0.2) 0 12%, transparent 13%),
+    radial-gradient(circle, rgba(75, 124, 255, 0.14) 0 34%, transparent 35%),
+    radial-gradient(circle, rgba(154, 92, 255, 0.13), transparent 58%);
+  filter: drop-shadow(0 0 48px rgba(41, 243, 255, 0.22));
+}
+
+.hero-visual::before,
+.hero-visual::after {
+  position: absolute;
+  inset: 12%;
+  content: "";
+  border: 1px solid rgba(41, 243, 255, 0.35);
+  border-radius: 50%;
+  box-shadow: inset 0 0 24px rgba(41, 243, 255, 0.1), 0 0 28px rgba(154, 92, 255, 0.18);
+}
+
+.hero-visual::after {
+  inset: 24%;
+  border-color: rgba(154, 92, 255, 0.4);
+  transform: rotate(22deg);
+}
+
+.ai-core {
+  position: absolute;
+  inset: 36%;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 50%;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.19), rgba(255, 255, 255, 0.04));
+  box-shadow: 0 0 52px rgba(41, 243, 255, 0.38);
+  backdrop-filter: blur(12px);
+}
+
+.ai-core span {
+  position: absolute;
+  inset: -20%;
+  border-radius: 50%;
+  background: conic-gradient(from 180deg, transparent, var(--cyan), var(--purple), transparent);
+  opacity: 0.48;
+  animation: spin 12s linear infinite;
+}
+
+.ai-core strong {
+  position: relative;
+  z-index: 1;
+  font-size: clamp(1.8rem, 5vw, 3rem);
+}
+
+.ai-orbit,
+.data-ring {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.ai-orbit {
+  inset: 6%;
+  border: 1px dashed rgba(41, 243, 255, 0.32);
+  animation: spin 26s linear infinite;
+}
+
+.orbit-two {
+  inset: 20%;
+  border-color: rgba(154, 92, 255, 0.32);
+  animation-duration: 19s;
+  animation-direction: reverse;
+}
+
+.data-ring {
+  width: 12px;
+  height: 12px;
+  background: var(--cyan);
+  box-shadow: 0 0 18px var(--cyan);
+}
+
+.ring-one {
+  top: 18%;
+  right: 21%;
+}
+
+.ring-two {
+  bottom: 22%;
+  left: 16%;
+  background: var(--purple);
+  box-shadow: 0 0 18px var(--purple);
+}
+
+/* About */
+.about-layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.78fr) minmax(0, 1.22fr);
+  gap: clamp(36px, 6vw, 76px);
+  align-items: start;
+  padding: 42px 44px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.03));
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(16px);
+}
+
+.about-layout .section-heading {
+  margin-bottom: 0;
+}
+
+.about-copy {
+  max-width: 760px;
+  padding-left: clamp(24px, 4vw, 46px);
+  border-left: 1px solid rgba(41, 243, 255, 0.28);
+}
+
+.about-copy p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.9;
+}
+
+.about-copy p:first-child {
+  position: relative;
+  margin-bottom: 28px;
+  color: var(--muted-strong);
+  font-size: 1.08rem;
+}
+
+.about-copy p:first-child::before {
+  position: absolute;
+  top: 0.4em;
+  bottom: 0.4em;
+  left: -18px;
+  width: 2px;
+  content: "";
+  background: linear-gradient(var(--cyan), transparent);
+  box-shadow: 0 0 12px rgba(41, 243, 255, 0.35);
+}
+
+.about-copy p:last-child {
+  margin-bottom: 0;
+}
+
+/* Capability cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.feature-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 260px;
+  padding: 72px 30px 34px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.028)),
+    radial-gradient(circle at 82% 88%, rgba(41, 243, 255, 0.1), transparent 40%);
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition), background var(--transition);
+}
+
+.feature-card::after {
+  position: absolute;
+  right: 28px;
+  bottom: 22px;
+  left: 28px;
+  height: 1px;
+  content: "";
+  background: linear-gradient(90deg, transparent, rgba(41, 243, 255, 0.56), rgba(154, 92, 255, 0.42), transparent);
+}
+
+.feature-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--line-bright);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.32), 0 0 18px rgba(41, 243, 255, 0.08);
+}
+
+.card-index {
+  position: absolute;
+  top: 22px;
+  right: 26px;
+  color: rgba(41, 243, 255, 0.16);
+  font-size: clamp(3.2rem, 6vw, 5.4rem);
+  font-weight: 900;
+  line-height: 1;
+}
+
+.feature-card h3 {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 16px;
+  font-size: clamp(1.24rem, 2vw, 1.5rem);
+  min-height: 2.75em;
+}
+
+.feature-card p {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  min-height: 6.7em;
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.82;
+}
+
+/* Applications */
+.fields {
+  width: 100%;
+  max-width: none;
+  padding-right: max(20px, calc((100% - var(--content)) / 2));
+  padding-left: max(20px, calc((100% - var(--content)) / 2));
+  background:
+    linear-gradient(180deg, rgba(3, 5, 17, 0), rgba(10, 15, 33, 0.82) 18% 82%, rgba(3, 5, 17, 0)),
+    radial-gradient(circle at 12% 52%, rgba(75, 124, 255, 0.1), transparent 28%);
+}
+
+.fields .section-heading {
+  margin-right: auto;
+  margin-left: auto;
+  text-align: center;
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  max-width: var(--content);
+  margin: 0 auto;
+}
+
+.field-item {
+  position: relative;
+  min-height: 142px;
+  padding: 22px 22px 22px 30px;
+  overflow: hidden;
+  border: 1px solid rgba(151, 188, 255, 0.14);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.04);
+  transition: transform var(--transition), border-color var(--transition), background var(--transition), box-shadow var(--transition);
+}
+
+.field-item::before {
+  position: absolute;
+  top: 22px;
+  bottom: 22px;
+  left: 0;
+  width: 3px;
+  content: "";
+  background: linear-gradient(var(--cyan), var(--purple));
+  box-shadow: 0 0 14px rgba(41, 243, 255, 0.42);
+}
+
+.field-item span {
+  display: inline-flex;
+  margin-bottom: 14px;
+  color: rgba(41, 243, 255, 0.58);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.field-item h3 {
+  margin-bottom: 8px;
+}
+
+.field-item p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.96rem;
+  line-height: 1.72;
+}
+
+.field-item:hover {
+  transform: translateY(-6px);
+  border-color: rgba(41, 243, 255, 0.32);
+  background: rgba(255, 255, 255, 0.055);
+  box-shadow: var(--shadow-soft);
+}
+
+/* Future */
+.future {
+  padding-top: 124px;
+  padding-bottom: 124px;
+}
+
+.future-panel {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(48px, 8vw, 92px) clamp(24px, 7vw, 86px);
+  border: 1px solid rgba(41, 243, 255, 0.22);
+  border-radius: var(--radius);
+  text-align: center;
+  background:
+    radial-gradient(circle at 50% 18%, rgba(41, 243, 255, 0.18), transparent 34%),
+    radial-gradient(circle at 82% 72%, rgba(154, 92, 255, 0.16), transparent 32%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.095), rgba(255, 255, 255, 0.03));
+  box-shadow: var(--shadow-glow);
+  backdrop-filter: blur(18px);
+}
+
+.future-panel::before {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 34px 34px;
+  opacity: 0.28;
+  transform: perspective(700px) rotateX(58deg) scale(1.35);
+  transform-origin: center bottom;
+  pointer-events: none;
+}
+
+.future-panel > * {
+  position: relative;
+  z-index: 1;
+}
+
+.future-panel h2,
+.future-panel p {
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.future-panel p {
+  max-width: 760px;
+  margin-bottom: 32px;
+  color: var(--muted-strong);
+  font-size: 1.08rem;
+}
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(3, 5, 14, 0.78);
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 110px;
+  color: var(--muted);
+}
+
+.footer-brand {
+  color: var(--text);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Tablet */
+@media (max-width: 920px) {
+  :root {
+    --nav-height: 112px;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+    padding: 14px 0;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding-top: 76px;
+  }
+
+  .hero-visual {
+    width: min(86vw, 430px);
+    margin: 0 auto;
+  }
+
+  .about-layout {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .about-copy {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .about-copy p:first-child::before {
+    left: -12px;
+  }
+
+  .card-grid,
+  .field-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 680px) {
+  :root {
+    --nav-height: 136px;
+  }
+
+  .navbar,
+  .section-shell,
+  .footer-inner {
+    width: min(100% - 28px, var(--content));
+  }
+
+  .section-shell {
+    padding: 72px 0;
+  }
+
+  .navbar {
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .nav-links {
+    justify-content: flex-start;
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+
+  .nav-cta {
+    min-height: 40px;
+    padding: 0 16px;
+  }
+
+  h1 {
+    max-width: 100%;
+    font-size: clamp(2.6rem, 13vw, 4.25rem);
+    line-height: 1.06;
+  }
+
+  h2 {
+    font-size: clamp(1.85rem, 9vw, 2.5rem);
+  }
+
+  .hero-text {
+    font-size: 1rem;
+  }
+
+  .hero-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .hero-stats,
+  .card-grid,
+  .field-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .hero-stats {
+    max-width: none;
+  }
+
+  .hero-stats div {
+    padding: 10px 8px;
+  }
+
+  .hero-stats dt {
+    font-size: 1rem;
+  }
+
+  .hero-stats dd {
+    font-size: 0.78rem;
+  }
+
+  .about-layout,
+  .feature-card,
+  .field-item {
+    padding: 24px;
+  }
+
+  .feature-card {
+    min-height: 230px;
+    padding-top: 68px;
+  }
+
+  .feature-card h3 {
+    min-height: auto;
+  }
+
+  .feature-card p {
+    min-height: auto;
+  }
+
+  .field-item {
+    min-height: auto;
+    padding-left: 28px;
+  }
+
+  .fields {
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+
+  .future {
+    padding-top: 86px;
+    padding-bottom: 86px;
+  }
+
+  .hero-visual {
+    width: min(92vw, 340px);
+  }
+
+}
+
+@media (max-width: 640px) {
+  .footer-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 96px;
+    padding: 24px 0;
+  }
+
+  .footer-links {
+    display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .logo {
+    font-size: 0.98rem;
+  }
+
+  .logo-mark {
+    width: 36px;
+    height: 36px;
+  }
+
+  .nav-cta {
+    width: 100%;
+  }
+
+  .nav-links a {
+    font-size: 0.9rem;
+  }
+
+  h1 {
+    font-size: clamp(2.35rem, 12vw, 3.2rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .ai-core span,
+  .ai-orbit {
+    animation: none;
+  }
+}
+
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="主导航">
+      <a class="logo" href="#hero" aria-label="AI Horizon 首页">
+        <span class="logo-mark">AI</span>
+        <span>AI Horizon</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#about">关于人工智能</a></li>
+        <li><a href="#capabilities">核心能力</a></li>
+        <li><a href="#fields">应用领域</a></li>
+        <li><a href="#future">未来展望</a></li>
+      </ul>
+
+      <a class="nav-cta" href="#future">探索 AI</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="hero">
+      <div class="hero-content">
+        <p class="eyebrow">ARTIFICIAL INTELLIGENCE</p>
+        <h1>
+          <span class="title-line">智能驱动世界</span>
+          <span class="title-line title-gradient">科技定义未来</span>
+        </h1>
+        <p class="hero-text">
+          人工智能正在以全新的方式理解语言、识别世界、分析数据，并帮助人类创造更高效、更智慧、更具想象力的未来。
+        </p>
+        <div class="hero-actions" aria-label="首屏操作">
+          <a class="btn btn-primary" href="#about">了解人工智能</a>
+          <a class="btn btn-secondary" href="#fields">探索未来</a>
+        </div>
+        <dl class="hero-stats" aria-label="AI 科技数据">
+          <div>
+            <dt>24/7</dt>
+            <dd>智能运行</dd>
+          </div>
+          <div>
+            <dt>6+</dt>
+            <dd>核心能力</dd>
+          </div>
+          <div>
+            <dt>∞</dt>
+            <dd>创新可能</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="ai-orbit orbit-one"></div>
+        <div class="ai-orbit orbit-two"></div>
+        <div class="ai-core">
+          <span></span>
+          <strong>AI</strong>
+        </div>
+        <div class="data-ring ring-one"></div>
+        <div class="data-ring ring-two"></div>
+      </div>
+    </section>
+
+    <section class="about section-shell" id="about">
+      <div class="about-layout">
+        <div class="section-heading">
+          <p class="eyebrow">WHAT IS AI</p>
+          <h2>人工智能，让机器拥有理解、学习与创造的能力</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            人工智能是一种模拟、延展并增强人类智能的技术体系。它通过算法、数据与计算能力，让机器能够感知环境、理解信息、发现规律，并在复杂场景中给出判断或建议。
+          </p>
+          <p>
+            从智能助手到自动驾驶，从精准医疗到创意生成，人工智能正在重塑工作流程、提升决策效率，也让更多重复、繁琐和高风险任务变得可自动化、可预测、可优化。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="capabilities section-shell" id="capabilities">
+      <div class="section-heading">
+        <p class="eyebrow">CORE ABILITIES</p>
+        <h2>核心能力</h2>
+      </div>
+      <div class="card-grid">
+        <article class="feature-card">
+          <span class="card-index">01</span>
+          <h3>自然语言处理</h3>
+          <p>理解、生成和分析人类语言，让机器能够进行对话、翻译、摘要和知识提取。</p>
+        </article>
+        <article class="feature-card">
+          <span class="card-index">02</span>
+          <h3>计算机视觉</h3>
+          <p>识别图像、视频和真实场景中的对象、行为与空间关系，构建机器视觉感知。</p>
+        </article>
+        <article class="feature-card">
+          <span class="card-index">03</span>
+          <h3>机器学习</h3>
+          <p>从数据中学习模式并持续优化模型，让系统在经验积累中变得更加精准。</p>
+        </article>
+        <article class="feature-card">
+          <span class="card-index">04</span>
+          <h3>数据分析</h3>
+          <p>快速处理海量信息，提炼趋势、风险和机会，为业务与科研提供洞察。</p>
+        </article>
+        <article class="feature-card">
+          <span class="card-index">05</span>
+          <h3>智能决策</h3>
+          <p>结合规则、预测和实时反馈，在复杂场景中辅助制定更可靠的行动方案。</p>
+        </article>
+        <article class="feature-card">
+          <span class="card-index">06</span>
+          <h3>内容生成</h3>
+          <p>生成文本、图像、音频和创意方案，扩展人类表达、设计与生产的边界。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="fields section-shell" id="fields">
+      <div class="section-heading">
+        <p class="eyebrow">APPLICATIONS</p>
+        <h2>应用领域</h2>
+      </div>
+      <div class="field-grid">
+        <article class="field-item">
+          <span>01</span>
+          <h3>医疗健康</h3>
+          <p>辅助诊断、药物研发、健康管理与个性化治疗。</p>
+        </article>
+        <article class="field-item">
+          <span>02</span>
+          <h3>智能交通</h3>
+          <p>优化交通流、自动驾驶、路径规划与安全预警。</p>
+        </article>
+        <article class="field-item">
+          <span>03</span>
+          <h3>教育</h3>
+          <p>个性化学习、智能评测、教学辅助与知识陪伴。</p>
+        </article>
+        <article class="field-item">
+          <span>04</span>
+          <h3>金融</h3>
+          <p>风险控制、智能投顾、反欺诈和实时市场分析。</p>
+        </article>
+        <article class="field-item">
+          <span>05</span>
+          <h3>工业制造</h3>
+          <p>预测维护、质量检测、柔性生产与供应链优化。</p>
+        </article>
+        <article class="field-item">
+          <span>06</span>
+          <h3>创意设计</h3>
+          <p>概念生成、视觉辅助、内容制作与灵感拓展。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="future section-shell" id="future">
+      <div class="future-panel">
+        <p class="eyebrow">NEXT FRONTIER</p>
+        <h2>未来已在运行，智能正在成为新的基础设施</h2>
+        <p>
+          当人工智能与云计算、机器人、生命科学和空间探索深度融合，下一代文明的生产力将被重新定义。现在，就是进入智能时代的起点。
+        </p>
+        <a class="btn btn-primary" href="#hero">重新探索</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="footer-brand" href="#hero">AI Horizon</a>
+      <p>© 2026 AI Horizon. All rights reserved.</p>
+      <div class="footer-links" aria-label="页脚导航">
+        <a href="#about">关于</a>
+        <a href="#capabilities">能力</a>
+        <a href="#fields">应用</a>
+        <a href="#future">未来</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>AI Horizon | 企业智能平台</title>
+  <meta name="description" content="AI Horizon 是面向企业的数据分析、智能助手与自动化决策平台，帮助团队更高效地理解信息、优化流程并提升业务响应速度。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23060816'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='24' font-weight='700' fill='%2329f3ff'%3EAI%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="loading-screen" aria-hidden="true">
+    <div class="loading-panel">
+      <strong>AI SYSTEM STARTING...</strong>
+      <span>Loading Neural Network...</span>
+      <b>100%</b>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="主导航">
+      <a class="logo" href="#hero" aria-label="AI Horizon 首页">
+        <span class="logo-mark">AI</span>
+        <span>AI Horizon</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="打开导航菜单">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="primary-nav">
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#capabilities">核心能力</a></li>
+        <li><a href="#fields">解决方案</a></li>
+        <li><a href="#future">未来愿景</a></li>
+      </ul>
+
+      <a class="nav-cta" href="#assistant-title">预约演示</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="hero">
+      <div class="hero-content">
+        <p class="eyebrow">ARTIFICIAL INTELLIGENCE</p>
+        <h1>
+          <span class="title-line">企业智能中枢</span>
+          <span class="title-line title-gradient">让数据驱动决策</span>
+        </h1>
+        <p class="hero-text">
+          AI Horizon 连接企业数据、团队知识和业务流程，为企业提供数据分析、知识问答与自动化协作能力，帮助团队提升效率、降低重复成本，并做出更可靠的业务决策。
+        </p>
+        <ul class="hero-points" aria-label="AI Horizon 企业价值">
+          <li>连接企业数据</li>
+          <li>沉淀团队知识</li>
+          <li>自动推进流程</li>
+        </ul>
+        <div class="hero-actions" aria-label="首屏操作">
+          <a class="btn btn-primary" href="#assistant-title">预约产品演示</a>
+          <a class="btn btn-secondary" href="#fields">查看解决方案</a>
+        </div>
+        <dl class="hero-stats" aria-label="AI Horizon 产品指标">
+          <div>
+            <dt>24/7</dt>
+            <dd>业务响应</dd>
+          </div>
+          <div>
+            <dt>3+</dt>
+            <dd>效率提升场景</dd>
+          </div>
+          <div>
+            <dt>98%</dt>
+            <dd>流程覆盖率</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="ai-orbit orbit-one"></div>
+        <div class="ai-orbit orbit-two"></div>
+        <div class="ai-core">
+          <span></span>
+          <strong>AI</strong>
+        </div>
+        <div class="data-ring ring-one"></div>
+        <div class="data-ring ring-two"></div>
+      </div>
+    </section>
+
+    <section class="system-status section-shell" aria-labelledby="system-status-title">
+      <div class="status-console">
+        <div class="section-heading">
+          <p class="eyebrow">LIVE INTELLIGENCE</p>
+          <h2 id="system-status-title">AI SYSTEM STATUS</h2>
+        </div>
+
+        <div class="status-grid" aria-label="AI 系统状态">
+          <article class="status-card">
+            <div>
+              <h3>Neural Network</h3>
+              <p class="status-value status-online">ONLINE</p>
+            </div>
+            <div class="status-track" aria-hidden="true">
+              <span class="status-fill status-fill-online" style="--status-value: 100%;"></span>
+            </div>
+          </article>
+
+          <article class="status-card">
+            <div>
+              <h3>Data Processing</h3>
+              <p class="status-value status-processing">98.7%</p>
+            </div>
+            <div class="status-track" aria-hidden="true">
+              <span class="status-fill status-fill-processing" style="--status-value: 98.7%;"></span>
+            </div>
+          </article>
+
+          <article class="status-card">
+            <div>
+              <h3>Learning Model</h3>
+              <p class="status-value status-active">ACTIVE</p>
+            </div>
+            <div class="status-track" aria-hidden="true">
+              <span class="status-fill status-fill-active" style="--status-value: 100%;"></span>
+            </div>
+          </article>
+
+          <article class="status-card">
+            <div>
+              <h3>Security Layer</h3>
+              <p class="status-value status-enabled">ENABLED</p>
+            </div>
+            <div class="status-track" aria-hidden="true">
+              <span class="status-fill status-fill-enabled" style="--status-value: 100%;"></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section-shell" id="about">
+      <div class="about-layout">
+        <div class="section-heading">
+          <p class="eyebrow">PLATFORM OVERVIEW</p>
+          <h2>AI Horizon，把企业数据、知识与流程连接成智能生产力</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            AI Horizon 是面向企业团队的智能平台。它通过自然语言理解、数据分析和自动化流程能力，帮助企业更快整理信息、识别问题并形成可执行建议。
+          </p>
+          <p>
+            无论是客户服务、运营分析、知识管理还是业务预测，AI Horizon 都可以作为企业的智能协作层，让重复工作更自动化，让关键决策更有依据。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="business-value section-shell" aria-labelledby="business-value-title">
+      <div class="section-heading">
+        <p class="eyebrow">WHY AI HORIZON</p>
+        <h2 id="business-value-title">为什么选择 AI Horizon</h2>
+      </div>
+      <div class="value-grid" aria-label="AI Horizon 企业价值">
+        <article class="value-card">
+          <span>01</span>
+          <h3>提升效率</h3>
+          <p>自动完成资料整理、摘要生成和初步分析，让团队把时间投入到更关键的判断与执行中。</p>
+        </article>
+        <article class="value-card">
+          <span>02</span>
+          <h3>降低成本</h3>
+          <p>减少重复沟通、人工检索和低价值手动操作，用稳定流程降低日常运营成本。</p>
+        </article>
+        <article class="value-card">
+          <span>03</span>
+          <h3>辅助决策</h3>
+          <p>从数据、文档和业务反馈中提取关键信号，为管理者提供更清晰的决策依据。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="capabilities section-shell" id="capabilities">
+      <div class="section-heading">
+        <p class="eyebrow">CORE ABILITIES</p>
+        <h2>平台核心能力</h2>
+      </div>
+      <div class="card-grid">
+        <article class="feature-card">
+          <span class="card-index">01</span>
+          <h3>企业知识问答</h3>
+          <p class="card-lead">让内部知识真正可查询、可复用。</p>
+          <p>理解文档、制度和业务资料，让团队用自然语言快速获取可靠答案。</p>
+        </article>
+        <article class="feature-card">
+          <span class="card-index">02</span>
+          <h3>智能数据分析</h3>
+          <p class="card-lead">把复杂数据转化为清晰业务洞察。</p>
+          <p>自动整理业务数据，识别趋势、异常和机会，辅助团队做出判断。</p>
+        </article>
+        <article class="feature-card">
+          <span class="card-index">03</span>
+          <h3>流程自动化</h3>
+          <p class="card-lead">让重复流程更稳定地自动运行。</p>
+          <p>把重复任务、信息流转和报告生成自动化，减少人工处理成本。</p>
+        </article>
+        <article class="feature-card">
+          <span class="card-index">04</span>
+          <h3>智能报告生成</h3>
+          <p class="card-lead">让业务分析更快进入可交付状态。</p>
+          <p>根据业务资料生成摘要、分析报告和行动建议，提升沟通效率。</p>
+        </article>
+        <article class="feature-card">
+          <span class="card-index">05</span>
+          <h3>风险识别预测</h3>
+          <p class="card-lead">提前发现风险，而不是事后补救。</p>
+          <p>结合历史数据和实时反馈，提前发现风险信号并给出处理方向。</p>
+        </article>
+        <article class="feature-card">
+          <span class="card-index">06</span>
+          <h3>多场景 AI 助手</h3>
+          <p class="card-lead">为不同团队提供贴近业务的智能协作入口。</p>
+          <p>支持客服、运营、销售和管理等场景，为不同团队提供智能协作能力。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="enterprise-value section-shell" aria-labelledby="enterprise-value-title">
+      <div class="section-heading">
+        <p class="eyebrow">ENTERPRISE VALUE</p>
+        <h2 id="enterprise-value-title">企业智能价值</h2>
+      </div>
+      <div class="enterprise-value-grid" aria-label="企业智能价值">
+        <article class="enterprise-value-card">
+          <span>效率提升</span>
+          <h3>让团队从重复工作中释放出来</h3>
+          <p>通过自动摘要、资料检索和流程协作，减少手动整理时间，让业务团队更专注于判断与执行。</p>
+        </article>
+        <article class="enterprise-value-card">
+          <span>数据洞察</span>
+          <h3>从分散数据中发现关键变化</h3>
+          <p>把运营、客户和流程数据转化为趋势、异常和机会，帮助管理者更快看清业务状态。</p>
+        </article>
+        <article class="enterprise-value-card">
+          <span>智能协作</span>
+          <h3>把 AI 融入真实业务流程</h3>
+          <p>连接知识库、业务系统和团队协作场景，让 AI 不只是回答问题，而是参与工作推进。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="fields section-shell" id="fields">
+      <div class="section-heading">
+        <p class="eyebrow">APPLICATIONS</p>
+        <h2>企业解决方案</h2>
+      </div>
+      <div class="field-grid">
+        <article class="field-item">
+          <span>01</span>
+          <h3>智能客服</h3>
+          <p>自动理解客户问题，快速生成回复建议，提升服务响应效率。</p>
+        </article>
+        <article class="field-item">
+          <span>02</span>
+          <h3>运营分析</h3>
+          <p>整合业务数据，输出趋势洞察、异常提醒和运营优化建议。</p>
+        </article>
+        <article class="field-item">
+          <span>03</span>
+          <h3>知识管理</h3>
+          <p>让企业文档、制度和经验沉淀为可查询、可复用的知识库。</p>
+        </article>
+        <article class="field-item">
+          <span>04</span>
+          <h3>金融风控</h3>
+          <p>识别异常交易、风险行为和数据波动，辅助风控团队快速判断。</p>
+        </article>
+        <article class="field-item">
+          <span>05</span>
+          <h3>工业质检</h3>
+          <p>辅助分析生产数据和质检信息，提前发现质量与效率问题。</p>
+        </article>
+        <article class="field-item">
+          <span>06</span>
+          <h3>企业办公</h3>
+          <p>自动生成会议纪要、工作总结和业务材料，降低日常沟通成本。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="assistant-demo section-shell" aria-labelledby="assistant-title">
+      <div class="assistant-window">
+        <div class="assistant-header">
+          <p class="eyebrow">AI ASSISTANT</p>
+          <h2 id="assistant-title">面向业务团队的 AI 助手</h2>
+        </div>
+
+        <div class="chat-panel" aria-live="polite">
+          <div class="chat-message user-message">
+            <span class="chat-label">User:</span>
+            <p>如何快速了解本季度运营数据的关键变化？</p>
+          </div>
+
+          <div class="chat-message ai-message">
+            <span class="chat-label">AI:</span>
+            <p class="typing-text">我会汇总核心指标、识别异常变化，并生成一份可执行的运营分析建议。</p>
+          </div>
+
+          <p class="assistant-state">
+            <span aria-hidden="true"></span>
+            AI 正在分析
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="future section-shell" id="future">
+      <div class="future-panel">
+        <p class="eyebrow">NEXT FRONTIER</p>
+        <h2>让 AI 成为企业持续增长的基础设施</h2>
+        <p>
+          当企业数据、业务系统和团队知识被智能连接，AI 不再只是工具，而会成为提升效率、洞察和协作能力的长期基础设施。
+        </p>
+        <ol class="future-timeline" aria-label="AI 未来发展时间线">
+          <li class="timeline-item">
+            <span class="timeline-year">2026</span>
+            <p>生成式 AI 普及</p>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-year">2030</span>
+            <p>AI 智能机器人</p>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-year">2035</span>
+            <p>智能城市系统</p>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-year">2040</span>
+            <p>人机协作新时代</p>
+          </li>
+        </ol>
+        <a class="btn btn-primary" href="#hero">重新探索</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="footer-brand" href="#hero">AI Horizon</a>
+      <p>© 2026 AI Horizon. All rights reserved.</p>
+      <div class="footer-links" aria-label="页脚导航">
+        <a href="#about">介绍</a>
+        <a href="#capabilities">能力</a>
+        <a href="#fields">方案</a>
+        <a href="#future">愿景</a>
+      </div>
+    </div>
+  </footer>
+  <button class="back-to-top" type="button" aria-label="返回页面顶部"></button>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
