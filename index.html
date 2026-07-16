@@ -4,19 +4,31 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
-  <title>AI Horizon | 企业级 AI SaaS 智能平台</title>
-  <meta name="description" content="AI Horizon 是面向企业的智能平台，帮助企业连接数据、知识和业务流程，降低人工成本，提升决策效率，并自动化关键业务流程。">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23060816'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='24' font-weight='700' fill='%2329f3ff'%3EAI%3C/text%3E%3C/svg%3E">
+  <title>AI Horizon｜企业智能平台与 AI 自动化解决方案</title>
+  <meta name="description" content="AI Horizon 是面向企业的 AI 智能平台，帮助团队连接企业知识、分析业务数据、自动化流程，并支持云端、私有化和 API 集成等部署方式。">
+  <meta name="theme-color" content="#070b14">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI Horizon｜企业智能平台与 AI 自动化解决方案">
+  <meta property="og:description" content="连接企业知识、业务数据和流程自动化，帮助团队更快获得可执行的 AI 工作建议。">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AI Horizon｜企业智能平台与 AI 自动化解决方案">
+  <meta name="twitter:description" content="企业级 AI 智能平台官网 Demo，展示知识管理、数据分析、流程自动化、部署和集成能力。">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "AI Horizon",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "AI Horizon 是一个企业级 AI SaaS 官网 Demo，展示企业知识管理、业务数据分析、流程自动化、部署和集成能力。"
+    }
+  </script>
 </head>
 <body>
-  <div class="loading-screen" aria-hidden="true">
-    <div class="loading-panel">
-      <strong>AI SYSTEM STARTING...</strong>
-      <span>Loading Neural Network...</span>
-      <b>100%</b>
-    </div>
-  </div>
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
 
   <header class="site-header">
     <nav class="navbar" aria-label="主导航">
@@ -32,17 +44,18 @@
       </button>
 
       <ul class="nav-links" id="primary-nav">
-        <li><a href="#about">安全合规</a></li>
-        <li><a href="#capabilities">核心能力</a></li>
+        <li><a href="#capabilities">平台能力</a></li>
+        <li><a href="#workspace">产品工作台</a></li>
         <li><a href="#fields">解决方案</a></li>
+        <li><a href="#deployment">部署与安全</a></li>
         <li><a href="#future">常见问题</a></li>
       </ul>
 
-      <a class="nav-cta" href="#assistant-title">预约企业演示</a>
+      <a class="nav-cta" href="#contact">预约企业演示</a>
     </nav>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <section class="hero section-shell" id="hero">
       <div class="hero-content">
         <p class="eyebrow">ENTERPRISE AI PLATFORM</p>
@@ -59,8 +72,8 @@
           <li>业务流程自动化</li>
         </ul>
         <div class="hero-actions" aria-label="首屏操作">
-          <a class="btn btn-primary" href="#assistant-title">预约企业演示</a>
-          <a class="btn btn-secondary" href="#fields">获取 AI 解决方案</a>
+          <a class="btn btn-primary" href="#contact">预约企业演示</a>
+          <a class="btn btn-secondary" href="#workspace">查看产品工作台</a>
         </div>
         <dl class="hero-stats" aria-label="AI Horizon 产品指标">
           <div>
@@ -143,7 +156,7 @@
 
     <section class="capabilities section-shell" id="capabilities">
       <div class="section-heading">
-        <p class="eyebrow">CORE PLATFORM</p>
+        <p class="eyebrow">平台能力</p>
         <h2>平台核心能力</h2>
       </div>
       <div class="card-grid">
@@ -186,9 +199,9 @@
       </div>
     </section>
 
-    <section class="enterprise-value section-shell" aria-labelledby="workflow-title">
+    <section class="enterprise-value section-shell" id="workflow" aria-labelledby="workflow-title">
       <div class="section-heading">
-        <p class="eyebrow">WORKFLOW</p>
+        <p class="eyebrow">使用路径</p>
         <h2 id="workflow-title">从数据接入到业务执行的完整流程</h2>
       </div>
       <div class="enterprise-value-grid" aria-label="AI Horizon 工作流程">
@@ -210,12 +223,12 @@
       </div>
     </section>
 
-    <section class="workspace section-shell" aria-labelledby="workspace-title">
+    <section class="workspace section-shell" id="workspace" aria-labelledby="workspace-title">
       <div class="section-heading">
-        <p class="eyebrow">AI HORIZON WORKSPACE</p>
+        <p class="eyebrow">产品工作台</p>
         <h2 id="workspace-title">一个面向业务团队的 AI 智能工作台</h2>
         <p>
-          工作台把业务数据、企业知识和自动化任务放在同一个操作界面中，适合客服、运营、销售支持和管理团队做日常分析、流程跟进与风险预警。
+          工作台把业务数据、企业知识和自动化任务放在同一个操作界面中，帮助不同团队完成日常分析、流程跟进与风险预警。
         </p>
       </div>
 
@@ -230,7 +243,13 @@
             <span class="workspace-status">已同步</span>
           </div>
 
-          <div class="workspace-grid">
+          <div class="workspace-tabs" role="tablist" aria-label="选择工作台业务场景">
+            <button class="workspace-tab is-active" type="button" role="tab" id="tab-operations" aria-selected="true" aria-controls="workspace-operations" data-workspace-tab="operations">运营团队</button>
+            <button class="workspace-tab" type="button" role="tab" id="tab-service" aria-selected="false" aria-controls="workspace-service" data-workspace-tab="service">客服团队</button>
+            <button class="workspace-tab" type="button" role="tab" id="tab-management" aria-selected="false" aria-controls="workspace-management" data-workspace-tab="management">管理层</button>
+          </div>
+
+          <div class="workspace-grid workspace-scenario is-active" id="workspace-operations" role="tabpanel" aria-labelledby="tab-operations" data-workspace-panel="operations">
             <article class="workspace-panel workspace-analytics">
               <span>数据分析面板</span>
               <h3>本周运营指标</h3>
@@ -277,18 +296,113 @@
               <p>识别流程延迟和客户响应风险，帮助团队提前安排跟进，减少事后补救。</p>
             </article>
           </div>
+
+          <div class="workspace-grid workspace-scenario" id="workspace-service" role="tabpanel" aria-labelledby="tab-service" data-workspace-panel="service" hidden>
+            <article class="workspace-panel workspace-analytics">
+              <span>服务概览</span>
+              <h3>待处理工单分布</h3>
+              <div class="workspace-chart" aria-hidden="true">
+                <i style="--bar: 68%;"></i>
+                <i style="--bar: 44%;"></i>
+                <i style="--bar: 72%;"></i>
+                <i style="--bar: 36%;"></i>
+                <i style="--bar: 58%;"></i>
+              </div>
+              <p>把常见问题、响应时长和客户反馈集中到一个视图中，辅助客服主管安排优先级。</p>
+            </article>
+
+            <article class="workspace-panel workspace-advice">
+              <span>AI 建议</span>
+              <h3>优先回复高价值客户</h3>
+              <p>根据服务等级、等待时间和历史记录生成处理建议，减少人工筛选。</p>
+            </article>
+
+            <article class="workspace-panel workspace-automation">
+              <span>自动化流程</span>
+              <h3>知识回复草稿</h3>
+              <ol>
+                <li>匹配知识库条目</li>
+                <li>生成回复草稿</li>
+                <li>交由人工确认</li>
+              </ol>
+            </article>
+
+            <article class="workspace-panel workspace-knowledge">
+              <span>企业知识库</span>
+              <h3>命中 12 条相关资料</h3>
+              <ul>
+                <li>售后政策</li>
+                <li>产品限制</li>
+                <li>服务话术</li>
+                <li>升级流程</li>
+              </ul>
+            </article>
+
+            <article class="workspace-panel workspace-risk">
+              <span>风险预测</span>
+              <h3>投诉风险：需关注</h3>
+              <p>识别长时间等待和多次追问客户，提醒团队提前介入。</p>
+            </article>
+          </div>
+
+          <div class="workspace-grid workspace-scenario" id="workspace-management" role="tabpanel" aria-labelledby="tab-management" data-workspace-panel="management" hidden>
+            <article class="workspace-panel workspace-analytics">
+              <span>经营概览</span>
+              <h3>关键目标进展</h3>
+              <div class="workspace-chart" aria-hidden="true">
+                <i style="--bar: 62%;"></i>
+                <i style="--bar: 79%;"></i>
+                <i style="--bar: 55%;"></i>
+                <i style="--bar: 66%;"></i>
+                <i style="--bar: 74%;"></i>
+              </div>
+              <p>汇总跨部门指标和异常变化，让管理者先看到需要判断的事项。</p>
+            </article>
+
+            <article class="workspace-panel workspace-advice">
+              <span>AI 建议</span>
+              <h3>关注交付延迟风险</h3>
+              <p>把项目延期信号、影响范围和建议动作整理成可讨论的管理摘要。</p>
+            </article>
+
+            <article class="workspace-panel workspace-automation">
+              <span>自动化流程</span>
+              <h3>周会摘要准备</h3>
+              <ol>
+                <li>汇总部门进展</li>
+                <li>标记异常事项</li>
+                <li>生成讨论提纲</li>
+              </ol>
+            </article>
+
+            <article class="workspace-panel workspace-knowledge">
+              <span>企业知识库</span>
+              <h3>关联 3 类经营资料</h3>
+              <ul>
+                <li>经营周报</li>
+                <li>项目复盘</li>
+                <li>风险记录</li>
+              </ul>
+            </article>
+
+            <article class="workspace-panel workspace-risk">
+              <span>风险预测</span>
+              <h3>目标偏差：中</h3>
+              <p>基于当前进展提示目标偏差，帮助管理者提前安排资源。</p>
+            </article>
+          </div>
         </div>
 
         <figure class="workspace-asset">
-          <img src="assets/ai-horizon-workspace.png" alt="AI Horizon 企业级 AI 工作台界面示意图">
-          <figcaption>辅助视觉素材：企业 AI 工作台界面概念图</figcaption>
+          <img src="assets/ai-horizon-workspace.png" width="1672" height="941" loading="lazy" decoding="async" alt="AI Horizon 企业级 AI 工作台界面示意图">
+          <figcaption>辅助视觉素材：用于说明产品界面方向，核心展示以左侧可交互工作台为准。</figcaption>
         </figure>
       </div>
     </section>
 
     <section class="fields section-shell" id="fields">
       <div class="section-heading">
-        <p class="eyebrow">SOLUTIONS</p>
+        <p class="eyebrow">解决方案</p>
         <h2>企业解决方案</h2>
       </div>
       <div class="field-grid">
@@ -325,27 +439,10 @@
       </div>
     </section>
 
-    <section class="about section-shell" id="about">
-      <div class="about-layout">
-        <div class="section-heading">
-          <p class="eyebrow">SECURITY</p>
-          <h2>面向企业环境设计的数据安全与权限控制</h2>
-        </div>
-        <div class="about-copy">
-          <p>
-            AI Horizon 支持按团队、角色和业务场景划分访问范围，确保员工只能使用被授权的数据、知识和流程能力。
-          </p>
-          <p>
-            平台建设重点放在数据加密、操作留痕、权限隔离和企业系统对接上，帮助企业在提升效率的同时控制数据风险。
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section class="deployment section-shell" aria-labelledby="deployment-title">
+    <section class="deployment section-shell" id="deployment" aria-labelledby="deployment-title">
       <div class="section-heading">
-        <p class="eyebrow">DEPLOYMENT</p>
-        <h2 id="deployment-title">支持不同阶段企业的部署方式</h2>
+        <p class="eyebrow">部署与接入</p>
+        <h2 id="deployment-title">按企业阶段选择合适的部署和集成方式</h2>
       </div>
       <div class="deployment-grid" aria-label="AI Horizon 部署方式">
         <article class="deployment-card">
@@ -366,9 +463,9 @@
       </div>
     </section>
 
-    <section class="business-value section-shell" aria-labelledby="integration-title">
+    <section class="business-value section-shell" id="integrations" aria-labelledby="integration-title">
       <div class="section-heading">
-        <p class="eyebrow">INTEGRATIONS</p>
+        <p class="eyebrow">系统集成</p>
         <h2 id="integration-title">连接企业现有工具，而不是替换工作习惯</h2>
       </div>
       <div class="value-grid" aria-label="AI Horizon 集成能力">
@@ -390,27 +487,18 @@
       </div>
     </section>
 
-    <section class="assistant-demo section-shell" aria-labelledby="assistant-title">
-      <div class="assistant-window">
-        <div class="assistant-header">
-          <p class="eyebrow">BUSINESS VALUE</p>
-          <h2 id="assistant-title">把 AI 产出落到具体业务指标上</h2>
+    <section class="about section-shell" id="about">
+      <div class="about-layout">
+        <div class="section-heading">
+          <p class="eyebrow">安全合规</p>
+          <h2>面向企业环境设计的数据安全与权限控制</h2>
         </div>
-
-        <div class="chat-panel" aria-live="polite">
-          <div class="chat-message user-message">
-            <span class="chat-label">目标:</span>
-            <p>减少人工整理资料、跨系统查找和重复沟通，让团队把时间投入到客户、运营和决策中。</p>
-          </div>
-
-          <div class="chat-message ai-message">
-            <span class="chat-label">结果:</span>
-            <p class="typing-text">AI Horizon 帮助企业更快汇总业务信息、识别异常变化，并生成可执行的流程建议。</p>
-          </div>
-
-          <p class="assistant-state">
-            <span aria-hidden="true"></span>
-            面向企业团队持续优化
+        <div class="about-copy">
+          <p>
+            AI Horizon 支持按团队、角色和业务场景划分访问范围，确保员工只能使用被授权的数据、知识和流程能力。
+          </p>
+          <p>
+            平台建设重点放在数据加密、操作留痕、权限隔离和企业系统对接上，帮助企业在提升效率的同时控制数据风险。
           </p>
         </div>
       </div>
@@ -418,30 +506,162 @@
 
     <section class="future section-shell" id="future">
       <div class="future-panel">
-        <p class="eyebrow">FAQ</p>
+        <p class="eyebrow">常见问题</p>
         <h2>企业客户常见问题</h2>
         <p>
-          第一阶段先提供清晰的官网信息架构，后续可以继续补充真实案例、部署方案和更完整的产品演示入口。
+          在正式引入 AI 前，企业通常会先确认系统接入、权限控制、试点范围和落地步骤。
         </p>
-        <ol class="future-timeline" aria-label="AI Horizon 常见问题">
-          <li class="timeline-item">
-            <span class="timeline-year">Q1</span>
-            <p>是否能接入企业已有系统？可以，平台定位是连接现有数据、文档和协作工具。</p>
-          </li>
-          <li class="timeline-item">
-            <span class="timeline-year">Q2</span>
-            <p>是否会影响数据权限？不会，企业可按角色、部门和场景控制可访问范围。</p>
-          </li>
-          <li class="timeline-item">
-            <span class="timeline-year">Q3</span>
-            <p>适合哪些团队先试点？客服、运营、销售支持和知识管理团队最容易先看到效率提升。</p>
-          </li>
-          <li class="timeline-item">
-            <span class="timeline-year">Q4</span>
-            <p>第一步如何开始？先选择一个高重复、强文档、强流程的场景做小范围验证。</p>
-          </li>
-        </ol>
-        <a class="btn btn-primary" href="#assistant-title">申请方案咨询</a>
+        <div class="faq-list" aria-label="AI Horizon 常见问题列表">
+          <article class="faq-item">
+            <h3>
+              <button class="faq-question" type="button" id="faq-question-1" aria-expanded="true" aria-controls="faq-answer-1" data-faq-button>
+                AI Horizon 可以接入哪些企业系统？
+                <span aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-question-1">
+              <p>可以围绕 CRM、ERP、订单系统、数据库、知识文档和协作工具做接入规划。具体接入范围需要根据企业现有系统、权限边界和试点场景确认。</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button class="faq-question" type="button" id="faq-question-2" aria-expanded="false" aria-controls="faq-answer-2" data-faq-button>
+                是否支持私有化部署？
+                <span aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-answer" id="faq-answer-2" role="region" aria-labelledby="faq-question-2" hidden>
+              <p>页面展示了云端部署、私有化部署和 API 集成三种方向。正式方案需要结合数据隔离、网络环境、权限要求和运维能力进一步评估。</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button class="faq-question" type="button" id="faq-question-3" aria-expanded="false" aria-controls="faq-answer-3" data-faq-button>
+                如何控制员工的数据访问权限？
+                <span aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-answer" id="faq-answer-3" role="region" aria-labelledby="faq-question-3" hidden>
+              <p>建议按团队、角色、业务场景和数据类型划分访问范围，让员工只使用被授权的知识、数据和流程能力。</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button class="faq-question" type="button" id="faq-question-4" aria-expanded="false" aria-controls="faq-answer-4" data-faq-button>
+                通常从哪个业务场景开始实施？
+                <span aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-answer" id="faq-answer-4" role="region" aria-labelledby="faq-question-4" hidden>
+              <p>通常建议从高重复、强文档、强流程的场景开始，例如客服知识回复、运营分析、报告生成或内部知识检索。</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button class="faq-question" type="button" id="faq-question-5" aria-expanded="false" aria-controls="faq-answer-5" data-faq-button>
+                项目上线需要多长时间？
+                <span aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-answer" id="faq-answer-5" role="region" aria-labelledby="faq-question-5" hidden>
+              <p>具体周期取决于数据准备、系统集成和场景复杂度，通常建议先从单一高价值场景进行验证，再逐步扩展。</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button class="faq-question" type="button" id="faq-question-6" aria-expanded="false" aria-controls="faq-answer-6" data-faq-button>
+                是否可以先进行小范围验证？
+                <span aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-answer" id="faq-answer-6" role="region" aria-labelledby="faq-question-6" hidden>
+              <p>可以。更稳妥的方式是先选择一个明确团队和业务流程，验证知识接入、权限控制、AI 建议质量和人工确认流程。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="assistant-demo contact section-shell" id="contact" aria-labelledby="contact-title">
+      <div class="assistant-window">
+        <div class="assistant-header">
+          <p class="eyebrow">预约演示</p>
+          <h2 id="contact-title">预约一次企业场景演示</h2>
+          <p>填写一个具体业务场景，页面会先完成前端校验。当前版本不会发送数据，正式上线前可接入企业邮箱或表单服务。</p>
+          <ul class="contact-points" aria-label="适合咨询的场景">
+            <li>企业知识库和内部问答</li>
+            <li>客服、运营、销售支持流程</li>
+            <li>数据分析、报告生成和风险提醒</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="consultation-form" novalidate>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="contact-name">姓名 <span aria-hidden="true">*</span></label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" required maxlength="40" aria-describedby="contact-name-error">
+              <p class="field-error" id="contact-name-error"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-company">公司名称 <span aria-hidden="true">*</span></label>
+              <input id="contact-company" name="company" type="text" autocomplete="organization" required maxlength="80" aria-describedby="contact-company-error">
+              <p class="field-error" id="contact-company-error"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-email">工作邮箱 <span aria-hidden="true">*</span></label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="100" aria-describedby="contact-email-error">
+              <p class="field-error" id="contact-email-error"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-phone">联系电话（选填）</label>
+              <input id="contact-phone" name="phone" type="tel" autocomplete="tel" maxlength="30" aria-describedby="contact-phone-error">
+              <p class="field-error" id="contact-phone-error"></p>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-scenario">希望了解的业务场景 <span aria-hidden="true">*</span></label>
+            <select id="contact-scenario" name="scenario" required aria-describedby="contact-scenario-error">
+              <option value="">请选择一个场景</option>
+              <option value="knowledge">企业知识库</option>
+              <option value="service">智能客服</option>
+              <option value="analytics">数据分析</option>
+              <option value="automation">流程自动化</option>
+              <option value="reporting">报告生成</option>
+              <option value="risk">风险识别</option>
+              <option value="other">其他</option>
+            </select>
+            <p class="field-error" id="contact-scenario-error"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-message">补充需求（选填）</label>
+            <textarea id="contact-message" name="message" rows="4" maxlength="300" aria-describedby="contact-message-hint contact-message-error"></textarea>
+            <p class="field-hint" id="contact-message-hint">最多 300 字。可以描述当前流程、系统或希望验证的场景。</p>
+            <p class="field-error" id="contact-message-error"></p>
+          </div>
+
+          <div class="form-check">
+            <input id="contact-privacy" name="privacy" type="checkbox" required aria-describedby="contact-privacy-error">
+            <label for="contact-privacy">我同意仅将以上信息用于演示咨询联系。<span aria-hidden="true">*</span></label>
+          </div>
+          <p class="field-error" id="contact-privacy-error"></p>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit" data-submit-label="提交预约需求">提交预约需求</button>
+            <button class="btn btn-secondary is-hidden" type="button" data-mail-button>生成邮件</button>
+          </div>
+
+          <p class="form-status" id="contact-form-status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
   </main>
@@ -451,9 +671,10 @@
       <a class="footer-brand" href="#hero">AI Horizon</a>
       <p>© 2026 AI Horizon. All rights reserved.</p>
       <div class="footer-links" aria-label="页脚导航">
-        <a href="#about">安全</a>
         <a href="#capabilities">能力</a>
         <a href="#fields">方案</a>
+        <a href="#deployment">部署</a>
+        <a href="#about">安全</a>
         <a href="#future">FAQ</a>
       </div>
     </div>
