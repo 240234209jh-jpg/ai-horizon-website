@@ -1783,22 +1783,22 @@ textarea:hover {
     flex-wrap: wrap;
   }
 
-  .js .navbar {
+  .navbar {
     position: relative;
     flex-wrap: nowrap;
     padding: 10px 0;
   }
 
-  .js .nav-toggle {
+  .nav-toggle {
     display: block;
     margin-left: auto;
   }
 
-  .js .nav-cta {
+  .nav-cta {
     display: none;
   }
 
-  .js .nav-links {
+  .nav-links {
     position: absolute;
     top: calc(100% + 1px);
     right: 0;
@@ -1819,18 +1819,18 @@ textarea:hover {
     transition: opacity var(--transition), transform var(--transition), visibility var(--transition);
   }
 
-  .js .nav-links.is-open {
+  .nav-links.is-open {
     opacity: 1;
     transform: translateY(0);
     visibility: visible;
   }
 
-  .js .nav-links a {
+  .nav-links a {
     display: block;
     padding: 12px 14px;
   }
 
-  .js .nav-links a::after {
+  .nav-links a::after {
     right: 14px;
     bottom: 7px;
     left: 14px;
@@ -2043,6 +2043,41 @@ textarea:hover {
 
   .footer-links {
     display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: clamp(2rem, 11vw, 2.7rem);
+    line-height: 1.12;
+    overflow-wrap: anywhere;
+  }
+
+  .hero-points,
+  .hero-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-points {
+    display: grid;
+  }
+
+  .hero-points li {
+    text-align: center;
+  }
+
+  .hero-stats div {
+    padding: 12px 14px;
+  }
+
+  .hero-stats dd {
+    font-size: 0.86rem;
+  }
+
+  .hero-visual {
+    width: min(86vw, 320px);
+    margin-right: auto;
+    margin-left: auto;
   }
 }
 
